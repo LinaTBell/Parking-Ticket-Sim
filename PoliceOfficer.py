@@ -1,5 +1,9 @@
-from typing import Union
+from typing import Union, TYPE_CHECKING
 from ParkingTicket import ParkingTicket
+
+if TYPE_CHECKING:
+    from ParkedCar import ParkedCar
+    from ParkingMeter import ParkingMeter
 
 class PoliceOfficer:
   def __init__(self, name: str, badge_number: str):
